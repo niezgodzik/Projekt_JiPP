@@ -1,0 +1,429 @@
+<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" FontFamily="Segoe UI" FontSize="12">
+  <FlowDocument.Tag><![CDATA[{
+  "timestamp": "2026-06-11 23:36:51",
+  "files": {
+    "P:\\proj\\Projekt_JiPP_Dawid_Niezgoda\\DLL\\DLL.vcxproj": {
+      "before": "7VltT9tIEO7nSv0JJ1lWK6AScSBc4YrjqiQcii5A1PCik5Citb0hS+xda70Gkuv9ofuVN+td23FImkQc5dTChwivZ3bHz848M7P7zy+vXtmf7sPAuMU8JozWza1K1TQw9ZhP6HXdTER/c8/85Lx5bXc4u8GeMJq4j5JAnCF+jUVcNw8SEvimAbNQeBoIEX20rNgb4BDFlZB4nMWsLyoeCy0f3+KARZhbYexKNWu7Wq2ZMLth2C2BwyPOkshoIxcHdVMv2GC0T64TjgQYGCthEJ/11mhRL0h8XDeb2E2uv14SWtvONECnNJWTythWeVCaIv/sToBEn/HQSSexrfxZScCAwmOW+gLjvuAAoxgvME9LPYeBCr37DzuPxQ6meBLkvmXa0ritaJxt5R6qHBYcAFxZjEpOexQwFwWFm140tJ9cqAhztnYrVdt6MKy96g88umPcV04nNW0rG9ISerqjhPjOX667u933fvt1cwfX4GcPuZt7uLa12fdQ1a+6e3sfdnf+zl011dHTfGFMnKAQxxHysNNst22rPKTlwPt9dheraM9iIP+WqvyWb4rIaVIDCqh0uIcR48LQn1M3365fNDSndJAYbFwd59TRiKKKZp1KBKDHpmHN2gIIRZ9Ilqiba2/XS4G58fXtemb9xlq9vjZBEGtmxjgllcz3y6xxNoqw8zmKAuKlhDQVnulrDd15jNNV2sTliBMcO4In2LYejmuFzMAzxoIYC+d2a6dWhE82qoUbA8SRJzDvguQ5JcDYMHdpdC72AHqxHcYqsJWo6/sB14eQ+s+QuxywAAME1xyFp5EgIRmnW6m3Z+7rZwU+p+TVQW+OKII8rNxw9JM6LJD9d0XuR/HY1mo0XaZnpVzKj4f3AlNZagJtCSgxdaaE5JoulMpOJoiSchc4D/uKmJfTyJiuO8BQrJorcV0pRaQ2QSp7iAfQOZeps0n4dNKayDmVBMSy7DXBuPiexCJeh3y18jxrG3niajMPBZCVmkigLIvkSXIpaB8D1FRSeIEqb1fmlB0pGb3ANB+mzKN+PKCyOCvxmgz9YyQ75TxoZa8BNS+haUGrpCdoY7X6NnO1RtBgYUQCrAeAzy4Rp0DDbdmZO+kvlJylQVX2gGi32W4MsDfUdVL+mAt0OAb+93AcM17YHjuXrZPa9n6veXhwfrTfa5yedE/bh/vv1ufIb8h+YfZM+VKyUofmHFEPH0Phq02aHtUVmzX93Xab0GGBQTdxu6MYAHdgghiKQ9sqhvIljzDFcAihavqWWl42G3rtua8zI/I1VSNZADSZ8x6561ncpGcWa0UH86h9/z2hnvzQ1DvkV4C/6I+e+SpHrEUFJ5DsvUws64BmvMiVcrdSzVL+mAvM8w3lZScvXqY8+wm9bKIXeWZm6R2ct9rNF2op6MzusFikR7KHt5iKguSA+YEufcdj0ciw/jTgwAVykTzRlYXr+8rANMzOxyuiTlDNN68nBLssSCQDSElIyVepA1y9r/hBoLRcQpfSCIirFOQ/shNVNmUUOcP2J3TjjCxLRcZ0qlgtRWZE9z+nyheSzNP/TxYvRa0Bjt0I9H1JcW+CKArkcRjjvSEKMPURH6PKIIqywnS22udOSxKIOpWdLeKiMer5iI68QQ/oAsrOJeYFG4YJXMSAOZyN4cx1jOlia0JMkT/GvHc3kvYvo5JJErx4+kK2d4N9ynxK2N1qencE7sGW17uBsnPYQ3DoPETeDZk0UfFjsa3FNdqD1Lxol72pXda9QqE2awsXKs3cwoVaD7dwoUq+LahHwiioLKEwjeuEykNcVzsIE+p6NIsJfW6k+jh9v5kfhelrj9nnWvntjfMv",
+      "after": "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"
+    }
+  }
+}]]></FlowDocument.Tag>
+  <Section Margin="0,24" TextAlignment="Center">
+    <Paragraph FontSize="24" FontWeight="Bold" Margin="12,0">
+      <LineBreak />
+      <Span Foreground="Gray">Qt Visual Studio Tools</Span>
+    </Paragraph>
+    <Paragraph FontSize="42" Margin="12,0" FontWeight="Bold">
+      <Span TextDecorations="Underline">Project Format Conversion</Span>
+    </Paragraph>
+    <Paragraph Margin="12,8" FontSize="18">
+      <Span>Report generated on 2026-06-11 23:36:51</Span>
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Files</Span>
+    </Paragraph>
+    <Paragraph Margin="24,12,0,0">
+      <Span FontFamily="Consolas" FontSize="14" Background="WhiteSmoke"><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+      <LineBreak />
+      <Hyperlink NavigateUri="file://P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj?before">[Before]</Hyperlink>
+      <Hyperlink NavigateUri="file://P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj?after">[After]</Hyperlink>
+      <Hyperlink NavigateUri="file://P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj?diff&amp;before&amp;after">
+                        [Diff before/after]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj?diff&amp;before&amp;current">
+                        [Diff before/current]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj?diff&amp;after&amp;current">
+                        [Diff after/current]
+                    </Hyperlink>
+      <LineBreak />
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Changes</Span>
+    </Paragraph>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Enabling multi-processor compilation]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Project format version]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Keyword>QtVS_v304</Keyword>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Fallback for QTMSBUILD environment variable]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Default Qt properties]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt build settings]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Warn if Qt/MSBuild is not found]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  </Target>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt property sheet]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt targets]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\DLL.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt.targets" Condition="Exists('$(QtMsBuild)\qt.targets')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+  </Section>
+  <Section>
+    <Paragraph />
+  </Section>
+</FlowDocument>
+<!--8JFbogdZ0OxqoqqNcccebmAUwDP0YWemvtLR/KKMPKY=-->

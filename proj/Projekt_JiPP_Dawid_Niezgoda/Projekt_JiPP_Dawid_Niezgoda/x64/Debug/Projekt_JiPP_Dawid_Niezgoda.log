@@ -1,0 +1,35 @@
+﻿   Qt/MSBuild: 3.5.0.0
+  Reading Qt configuration (C:/Qt/6.11.1/msvc2022_64/bin/qmake)
+   Qt: 6.11.1
+  interfejs_graficzny.cpp
+  main.cpp
+  okno_zarzadzania.cpp
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „main.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „main.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „interfejs_graficzny.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „interfejs_graficzny.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „okno_zarzadzania.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „okno_zarzadzania.cpp”)
+  
+\;(1,1): error C1083: Nie można otworzyć pliku źródło: ';': No such file or directory
+  (kompilowanie pliku źródłowego „/;”)
+  
+  ;
+  moc_okno_zarzadzania.cpp
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „x64/Debug/qt/moc/moc_okno_zarzadzania.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „x64/Debug/qt/moc/moc_okno_zarzadzania.cpp”)
+  

@@ -1,0 +1,63 @@
+﻿   Qt/MSBuild: 3.5.0.0
+  Reading Qt configuration (C:/Qt/6.11.1/msvc2022_64/bin/qmake)
+   Qt: 6.11.1
+  baza_danych_binarna.cpp
+  menadzer_wydarzen.cpp
+  wydarzenia_impl.cpp
+  wyjatek_aplikacji.cpp
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „menadzer_wydarzen.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „menadzer_wydarzen.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „wyjatek_aplikacji.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „wydarzenia_impl.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x23, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „baza_danych_binarna.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „wyjatek_aplikacji.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „wydarzenia_impl.cpp”)
+  
+P:\include\API.h(1,1): warning C4828: Plik zawiera znak rozpoczynający się od przesunięcia 0x25, który jest niedozwolony w bieżącym zestawie znaków źródła (strona kodowa 65001).
+  (kompilowanie pliku źródłowego „baza_danych_binarna.cpp”)
+  
+P:\include\wyjatek_aplikacji.hpp(7,49): warning C4275: interfejs niebędący interfejsem dll class "std::exception"użyto jako podstawowego dla interfejsu biblioteki dll class "WyjatekAplikacji"
+  (kompilowanie pliku źródłowego „wyjatek_aplikacji.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h(49,35):
+      zobacz deklarację „std::exception”
+      P:\include\wyjatek_aplikacji.hpp(7,18):
+      zobacz deklarację „WyjatekAplikacji”
+  
+P:\include\wyjatek_aplikacji.hpp(7,49): warning C4275: interfejs niebędący interfejsem dll class "std::exception"użyto jako podstawowego dla interfejsu biblioteki dll class "WyjatekAplikacji"
+  (kompilowanie pliku źródłowego „baza_danych_binarna.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h(49,35):
+      zobacz deklarację „std::exception”
+      P:\include\wyjatek_aplikacji.hpp(7,18):
+      zobacz deklarację „WyjatekAplikacji”
+  
+P:\include\wyjatek_aplikacji.hpp(7,49): warning C4275: interfejs niebędący interfejsem dll class "std::exception"użyto jako podstawowego dla interfejsu biblioteki dll class "WyjatekAplikacji"
+  (kompilowanie pliku źródłowego „wydarzenia_impl.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h(49,35):
+      zobacz deklarację „std::exception”
+      P:\include\wyjatek_aplikacji.hpp(7,18):
+      zobacz deklarację „WyjatekAplikacji”
+  
+LINK : warning LNK4044: nierozpoznana opcja „/utf-8”; zignorowano
+  DLL.vcxproj -> P:\proj\Projekt_JiPP_Dawid_Niezgoda\x64\Debug\DLL.dll
+  P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\API.h
+          1 file(s) copied.
+  P:\proj\Projekt_JiPP_Dawid_Niezgoda\DLL\*.hpp 
+          0 file(s) copied.
+  Nie można odnaleźć określonego pliku.
+  P:\proj\Projekt_JiPP_Dawid_Niezgoda\x64\Debug\DLL.dll
+          1 file(s) copied.
+  P:\proj\Projekt_JiPP_Dawid_Niezgoda\x64\Debug\DLL.lib
+          1 file(s) copied.
